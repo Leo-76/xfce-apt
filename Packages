@@ -46,3 +46,20 @@ Description: Kit macOS 3 pour XFCE (themes GTK, icones, curseurs)
  Le paquet n'embarque aucun fichier de l'original : la commande xfce-macos-3
  telecharge la version figee de l'original (info | fetch | install | remove).
 
+Package: xpkg
+Version: 0.2
+Architecture: all
+Maintainer: Leo-76 <leo-76@users.noreply.github.com>
+Depends: curl
+Recommends: openssl
+Filename: ./xpkg_0.2_all.deb
+Size: 3132
+MD5sum: 22abdd0a347e75368ad01bbb803b3985
+SHA1: 52dd2bb7c781e15268c9f5b1d3ca9583039f56a1
+SHA256: 70cec9ec2f9701de7addeabe5ff0b6716bbab61ef9e3f181f4f33cfec48cc769
+Section: utils
+Priority: optional
+Description: gestionnaire de paquets signe pour les kits XFCE/macOS
+ Commandes : update, list, search, show, install, remove, files, status.
+ Verifie la signature Ed25519 de l index et le SHA-256 de chaque paquet.
+
