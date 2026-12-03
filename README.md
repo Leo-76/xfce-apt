@@ -9,6 +9,7 @@ Depot **signe** (GPG ed25519, `InRelease` + `Release.gpg`). Empreinte : `4049 47
     sudo curl -fsSL https://leo-76.github.io/xfce-apt/xfce-apt.gpg -o /etc/apt/keyrings/xfce-apt.gpg
     echo "deb [signed-by=/etc/apt/keyrings/xfce-apt.gpg] https://leo-76.github.io/xfce-apt ./" | sudo tee /etc/apt/sources.list.d/leo.list
     sudo apt update && sudo apt install xfce-macos-3
+    sudo apt install xpkg        # gestionnaire CLI 0.2 (signature Ed25519)
 
 Teste : construction sur Debian, `apt-get install` / `remove` des 3 paquets depuis une source `file:`.
 Teste aussi : `apt update` / `apt install` via HTTPS (Pages) ; rendu sous XFCE 4 (Debian 13, Plank, X11).
